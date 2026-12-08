@@ -1,0 +1,25 @@
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# RStudio temporary files
+*.Rproj.user
+
+# Sequencing alignment files
+*.bam
+*.bai
+*.sam
+*.cram
+
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Temporary and log files
+*.tmp
+*.log

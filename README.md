@@ -12,24 +12,24 @@ This repository documents my learning journey, including programming exercises, 
 
 ```text
 R-Bioinformatics-Portfolio/
-  │
+│
 ├── 00_R_Fundamentals/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 01_Data_Analysis/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 02_Bioconductor/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 03_Bioinformatics_Projects/
-  │   └── Sickle_Cell_Disease_CRISPR/
-  │
+│   └── Sickle_Cell_Disease_CRISPR/
+│
 ├── 04_Additional_Studies/
-  │
+│
 └── README.md
 ```
 
@@ -84,24 +84,24 @@ Este repositório documenta minha trajetória de aprendizado, reunindo exercíci
 
 ```text
 R-Bioinformatics-Portfolio/
-  │
+│
 ├── 00_R_Fundamentals/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 01_Data_Analysis/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 02_Bioconductor/
-  │   ├── Notes/
-  │   └── Exercises/
-  │
+│   ├── Notes/
+│   └── Exercises/
+│
 ├── 03_Bioinformatics_Projects/
-  │   └── Sickle_Cell_Disease_CRISPR/
-  │
+│   └── Sickle_Cell_Disease_CRISPR/
+│
 ├── 04_Additional_Studies/
-  │
+│
 └── README.md
 ```
 
